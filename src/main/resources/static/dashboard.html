@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Store Management — Dashboard</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <p class="sidebar-brand">Storeroom Console</p>
+    <p class="sidebar-sub">Store Management</p>
+
+    <div id="roleStamp" class="role-stamp">
+      <span class="stamp-label">Access</span>
+      <span class="stamp-role" id="stampRoleText">—</span>
+    </div>
+
+    <div class="user-meta">
+      Signed in as<br/><strong id="usernameText">—</strong>
+    </div>
+
+    <p class="nav-section-label">Permissions</p>
+    <div class="nav-count" id="actionCount">— actions available</div>
+
+    <div class="sidebar-footer">
+      <button class="btn-secondary" id="logoutBtn" style="width:100%;">Sign out</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="main-header">
+      <h1 class="main-title">Available actions</h1>
+    </div>
+    <p class="main-sub" id="mainSub">Only endpoints your role is permitted to call are shown below.</p>
+
+    <div id="actionsContainer"></div>
+  </main>
+</div>
+
+<!-- Run-action modal -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 class="modal-title" id="modalTitle">Action</h2>
+      <button class="modal-close" id="modalClose">&times;</button>
+    </div>
+    <p class="modal-path" id="modalPath"></p>
+
+    <div id="modalParams"></div>
+    <div id="modalBodyField"></div>
+
+    <div class="btn-row">
+      <button class="btn-primary" id="modalRunBtn">Run</button>
+    </div>
+
+    <div class="result-panel" id="resultPanel" style="display:none;">
+      <span class="result-status" id="resultStatus"></span>
+      <pre class="result-body" id="resultBody"></pre>
+    </div>
+  </div>
+</div>
+
+<script src="api.js"></script>
+<script src="actions.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

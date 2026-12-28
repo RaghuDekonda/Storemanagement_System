@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Store Management — Sign in</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="login-shell">
+  <div class="login-card">
+    <p class="brand-eyebrow">Storeroom Console</p>
+    <h1 class="brand-title">Sign in to<br/>the back office</h1>
+
+    <div id="loginError" class="login-error"></div>
+
+    <form id="loginForm">
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" type="text" autocomplete="username" required />
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required />
+      </div>
+
+      <div class="field">
+        <label for="role">Your role</label>
+        <select id="role" required>
+          <option value="" disabled selected>Select a role…</option>
+          <option value="MANAGER">Manager</option>
+          <option value="PRODUCT-MANAGER">Product Manager</option>
+          <option value="CASHIER">Cashier</option>
+        </select>
+        <p class="field-hint">This just decides which actions are shown to you next — the server independently checks your account's real permissions on every request.</p>
+      </div>
+
+      <button type="submit" class="btn-primary" id="loginBtn">Sign in</button>
+    </form>
+
+    <div class="login-footnote">
+      Authenticates against the Spring Security Basic Auth layer. Credentials are kept only in this tab's session storage and sent as a Basic Auth header with each request.
+    </div>
+  </div>
+</div>
+
+<script src="api.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
