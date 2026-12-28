@@ -13,16 +13,14 @@ A role-based store management application for managing employees, products, inve
 
 ## Tech Stack
 
-- Java 25
-- Spring Boot 4.1.0
+- Java
+- Spring Boot 
 - Spring Web MVC
 - Spring Security with HTTP Basic authentication
 - Spring Data JPA
 - Hibernate
 - MySQL
-- Maven Wrapper
 - HTML, CSS, and JavaScript
-- JUnit 5
 
 ## Project Structure
 
@@ -55,11 +53,6 @@ src/main/resources/
 - MySQL 8 or a compatible MySQL server
 - Maven is not required separately; use the included Maven Wrapper
 
-Verify Java:
-
-```powershell
-java -version
-```
 
 ## Database Setup
 
