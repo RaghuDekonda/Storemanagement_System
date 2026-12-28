@@ -18,7 +18,6 @@ A role-based store management application for managing employees, products, inve
 - Spring Web MVC
 - Spring Security with HTTP Basic authentication
 - Spring Data JPA
-- Hibernate
 - MySQL
 - HTML, CSS, and JavaScript
 
