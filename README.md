@@ -1,4 +1,4 @@
-# Store Management
+# Storemanagement_System
 
 A role-based store management application for managing employees, products, inventory, and sales. It combines a Spring Boot REST API with a lightweight HTML/CSS/JavaScript dashboard.
 
